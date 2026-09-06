@@ -4,8 +4,8 @@
   "allTimeLow": "0.180",
   "allTimeHighAt": "2026-08-13T10:42:13.927Z",
   "allTimeLowAt": "2026-09-02T11:42:26.029Z",
-  "outageActive": false,
-  "outageStartedAt": null,
+  "outageActive": true,
+  "outageStartedAt": "2026-09-06T08:53:24.732Z",
   "lastRecoveredAt": "2026-08-22T15:41:55.775Z",
   "lastChangeAt": "2026-09-05T09:29:39.528Z"
 }
